@@ -1,0 +1,6 @@
+{
+  "name": "Apex CRM & Auth Suite",
+  "description": "Modern enterprise CRM Core System & Authentication Module built with React, Redux Toolkit, Framer Motion, and Tailwind CSS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
