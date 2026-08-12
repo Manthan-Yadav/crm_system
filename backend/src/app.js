@@ -22,7 +22,9 @@ app.use(cookieParser());
 connect().then(() => {
     listener();
 })
-
+app.use("/api", (req, res) => {
+  res.status(200).json({ message: "API is working!" });
+});
 app.use("/api/auth", AuthRouter);
 app.use("/api/user", UpdateUserRouter);
 
